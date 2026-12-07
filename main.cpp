@@ -12,7 +12,7 @@ T half(T num)
     return num / 2;
 }
 
-// explicit function for int values to handle rounding properly
+// explicit function for int values to handle rounding properly.
 int half(int num){
     return static_cast<int>(round(static_cast<double>(num) / 2.0));
 }
